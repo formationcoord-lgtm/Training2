@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="mt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ŻAK Malta Training 2 : QED NISMA!</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@700&display=swap');
+
+:root {
+  --color-dark: #4b1a1a;           /* deep wine red for text */
+  --color-mid: #7b1720;            /* rich maroon */
+  --color-highlight: #9f2933;      /* warm dark red highlight */
+  --color-bg-light: #f9ecec;       /* very light wine-cream background */
+  --color-bg-dark: #5e1b22;        /* dark maroon-red for background gradient */
+  --font-serif: 'Merriweather', serif;
+  --font-sans: 'Poppins', sans-serif;
+  --radius: 8px;
+  --shadow-light: rgba(0,0,0,0.07);
+  --shadow-medium: rgba(0,0,0,0.15);
+  --shadow-strong: rgba(0,0,0,0.22);
+  --transition-ease: 0.3s ease;
+}
+
+/* Reset and base */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: linear-gradient(to bottom, var(--color-bg-light) 0%, var(--color-bg-dark) 100%);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--color-dark);
+  scroll-behavior: smooth;
+}
+
+a {
+  color: var(--color-highlight);
+  text-decoration: none;
+  transition: color var(--transition-ease);
+}
+a:hover, a:focus {
+  color: var(--color-mid);
+  text-decoration: underline;
+  outline: none;
+}
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 30px 5%;
+  background: #f9e8e8;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 24px var(--shadow-light);
+  color: var(--color-dark);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.header-logos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.header-logos a {
+  transition: transform var(--transition-ease);
+  cursor: pointer;
+  display: inline-block;
+}
+.header-logos a:hover,
+.header-logos a:focus {
+  transform: scale(1.1);
+  outline: none;
+}
+
+.header-logos img {
+  height: 50px;
+  padding: 5px 10px;
+  border-radius: var(--radius);
+  background: #f9eae9;
+  box-shadow: 0 3px 12px var(--shadow-light);
+  user-select: none;
+  pointer-events: none;
+  object-fit: contain;
+  width: auto;
+}
+
+h1, h2 {
+  font-family: var(--font-serif);
+  color: var(--color-mid);
+  line-height: 1.15;
+  letter-spacing: 1.5px;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 10px;
+  user-select: none;
+  text-shadow: 1px 1px 2px rgba(123, 23, 32, 0.5);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 4vw, 2.3rem);
+  margin-bottom: 14px;
+  user-select: none;
+}
+
+.heading-text {
+  font-size: clamp(1rem, 2vw, 1.4rem);
+  color: var(--color-highlight);
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  user-select: none;
+}
+
+.erasmus-text {
+  font-size: clamp(0.9rem, 1.8vw, 1.1rem);
+  color: var(--color-mid);
+  font-style: italic;
+  letter-spacing: 1.6px;
+  font-weight: 600;
+  margin-top: 6px;
+  user-select: none;
+}
+
+.image-container {
+  width: 90%;
+  max-width: 900px;
+  aspect-ratio: 16 / 9;
+  margin: 30px auto 24px;
+  background: #fff4f3;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 12px 30px var(--shadow-light);
+  position: relative;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius);
+  user-select: none;
+  pointer-events: none;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+figure figcaption {
+  margin-top: 12px;
+  color: var(--color-mid);
+  font-style: italic;
+  text-align: center;
+  font-size: 1rem;
+  max-width: 900px;
+  user-select: none;
+  padding: 0 5%;
+}
+
+.features {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.feature {
+  background: #f9e4e4;
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  box-shadow: inset 0 0 18px rgba(159, 41, 51, 0.15);
+  flex: 1 1 320px;
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  color: var(--color-dark);
+  cursor: default;
+  transition: box-shadow 0.3s ease;
+}
+
+.feature:hover,
+.feature:focus-within {
+  box-shadow: 0 12px 28px rgba(159, 41, 51, 0.4);
+  outline: none;
+}
+
+.feature h2 {
+  font-family: var(--font-serif);
+  color: var(--color-mid);
+  border-bottom: 3px solid var(--color-highlight);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  font-size: clamp(1.6rem, 2vw, 2rem);
+  text-shadow: 1px 1px 2px rgba(159, 41, 51, 0.3);
+  user-select: none;
+}
+
+.feature ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: clamp(0.95rem, 1.6vw, 1.1rem);
+  line-height: 1.5;
+  flex-grow: 1;
+  color: var(--color-dark);
+}
+
+.feature ul li {
+  position: relative;
+  padding-left: 26px;
+  margin-bottom: 14px;
+}
+
+.feature ul li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  font-size: 1.6rem;
+  color: var(--color-highlight);
+}
+
+.feature figure {
+  margin-top: 22px;
+  text-align: center;
+  background: none;
+  border: none;
+  box-shadow: none;
+}
+
+.feature figure img {
+  border-radius: var(--radius);
+  max-width: 100%;
+  height: auto;
+  box-shadow: 0 6px 18px rgba(159, 41, 51, 0.2);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature figure img:hover,
+.feature figure img:focus {
+  transform: scale(1.07);
+  box-shadow: 0 10px 30px rgba(159, 41, 51, 0.5);
+  outline: none;
+}
+
+.feature figcaption {
+  margin-top: 10px;
+  font-style: italic;
+  font-size: 1rem;
+  color: #a85656;
+  user-select: none;
+}
+
+.bottom-band {
+  max-width: 95%;
+  margin: 0 auto 50px;
+  font-style: italic;
+  color: var(--color-mid);
+  text-align: center;
+  font-size: clamp(1rem, 1.6vw, 1.3rem);
+  padding: 14px 5%;
+  border-top: 2px solid var(--color-highlight);
+  font-weight: 500;
+  user-select: none;
+  box-sizing: border-box;
+  line-height: 1.55;
+}
+
+.bold-text {
+  font-weight: 900;
+  font-family: var(--font-serif);
+}
+
+.facilitator-section {
+  background-color: #f9edee;
+  color: var(--color-dark);
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px 5%;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 30px var(--shadow-light);
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.facilitator-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.facilitator-portrait {
+  width: 180px;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px var(--shadow-light);
+  object-fit: cover;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.facilitator-bio {
+  flex: 1;
+  max-width: 600px;
+  min-width: 250px;
+  text-align: left;
+  color: var(--color-dark);
+}
+
+.facilitator-bio h2 {
+  font-family: var(--font-serif);
+  color: var(--color-mid);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-top: 0;
+  font-size: clamp(1.8rem, 3vw, 2.3rem);
+  user-select: none;
+  text-shadow: 1px 1px 2px rgba(123, 23, 32, 0.3);
+}
+
+.facilitator-bio p {
+  font-size: clamp(1rem, 1.7vw, 1.15rem);
+  color: var(--color-dark);
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+.facilitator-activity {
+  background: #fcf6f6;
+  margin-top: 20px;
+  max-width: 900px;
+  width: 90%;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(159, 41, 51, 0.15);
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.facilitator-activity img {
+  width: 100%;
+  height: auto;
+  display: block;
+  user-select: none;
+}
+
+.facilitator-activity figcaption {
+  font-style: italic;
+  font-size: 1rem;
+  margin: 0;
+  padding: 18px 12px;
+  color: #783d3d;
+  user-select: none;
+}
+
+.deadline-section {
+  background: #f8ecec;
+  max-width: 900px;
+  margin: 60px auto 50px;
+  padding: 30px 5%;
+  border-radius: var(--radius);
+  box-shadow: 0 6px 20px rgba(123, 23, 32, 0.2);
+  color: var(--color-dark);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.deadline-info {
+  max-width: 700px;
+  font-family: var(--font-sans);
+}
+
+.deadline-label {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 1.7px;
+  margin-bottom: 8px;
+  user-select: none;
+}
+
+.deadline-date {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin: 6px 0 15px 0;
+  color: var(--color-mid);
+  text-shadow: 1px 1px 3px rgba(123, 23, 32, 0.3);
+  user-select: text;
+  line-height: 1.1;
+}
+
+.highlight-date {
+  color: var(--color-highlight);
+}
+
+.deadline-info p {
+  font-size: 1.12rem;
+  color: var(--color-dark);
+  line-height: 1.4;
+  margin: 10px 0;
+  user-select: text;
+}
+
+.apply-button {
+  background-color: var(--color-mid);
+  color: #fff;
+  padding: 16px 32px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  text-align: center;
+  margin-top: 10px;
+  flex-shrink: 0;
+  box-shadow: 0 5px 15px rgba(159, 41, 51, 0.7);
+  border: none;
+  transition: background-color var(--transition-ease), box-shadow 0.3s ease;
+  display: inline-block;
+  min-width: 180px;
+}
+
+.apply-button:hover,
+.apply-button:focus {
+  background-color: var(--color-highlight);
+  color: var(--color-dark);
+  outline: none;
+  box-shadow: 0 0 15px 5px rgba(159, 41, 51, 0.7);
+}
+
+.page-footer {
+  max-width: 900px;
+  margin: 0 auto 36px;
+  padding: 28px 5%;
+  background-color: var(--color-bg-light);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 15px rgba(123, 23, 32, 0.15);
+  display: flex;
+  justify-content: space-between;
+  color: var(--color-dark);
+  font-family: var(--font-sans);
+  flex-wrap: wrap;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+.footer-left {
+  flex: 1 1 280px;
+  min-width: 280px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer-logo {
+  width: 56px;
+  height: auto;
+  user-select: none;
+  filter: brightness(0) saturate(100%) invert(22%) sepia(73%) saturate(372%) hue-rotate(338deg) brightness(94%) contrast(102%);
+}
+
+.footer-text {
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--color-mid);
+}
+
+.footer-right {
+  flex: 1 1 220px;
+  min-width: 220px;
+  font-size: 1rem;
+  text-align: left;
+  color: var(--color-dark);
+}
+
+.footer-right h3 {
+  margin-top: 0;
+  font-weight: 700;
+  color: var(--color-mid);
+  letter-spacing: 1.1px;
+  user-select: none;
+}
+
+.footer-right p {
+  margin: 6px 0;
+}
+
+.footer-right a {
+  color: var(--color-mid);
+  text-decoration: none;
+  transition: color var(--transition-ease);
+}
+
+.footer-right a:hover,
+.footer-right a:focus {
+  text-decoration: underline;
+  outline: none;
+}
+
+.footer-center {
+  flex: 1 1 100%;
+  text-align: center;
+  font-style: italic;
+  margin-top: 24px;
+  font-weight: 600;
+  color: var(--color-mid);
+  user-select: none;
+}
+
+#back-to-top {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  background-color: var(--color-mid);
+  color: #fff;
+  padding: 14px 18px;
+  border-radius: 50%;
+  font-size: 24px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 0 10px var(--color-mid);
+  border: none;
+  user-select: none;
+  display: none;
+  z-index: 9999;
+  transition: background-color var(--transition-ease);
+}
+
+#back-to-top:hover,
+#back-to-top:focus {
+  background-color: var(--color-highlight);
+  outline: none;
+  box-shadow: 0 0 15px 5px rgba(159, 41, 51, 0.7);
+}
+
+@media (max-width: 760px) {
+  .container {
+    margin: 20px auto;
+    padding: 25px 5%;
+  }
+  h1 {
+    font-size: 2.4rem;
+  }
+  .header-logos img {
+    height: 45px;
+    padding: 3px 5px;
+  }
+  .features {
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 36px;
+  }
+  .feature {
+    max-width: 100%;
+  }
+  .bottom-band {
+    font-size: 1.1rem;
+    padding: 14px 5%;
+  }
+  .image-container {
+    margin: 24px auto 20px;
+    width: 95%;
+    max-height: 300px;
+    aspect-ratio: unset;
+  }
+  .deadline-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .apply-button {
+    min-width: 100%;
+    text-align: center;
+  }
+  .page-footer {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 28px;
+    padding: 28px 5%;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2rem;
+    letter-spacing: 1.2px;
+  }
+  .header-logos img {
+    height: 38px;
+    padding: 2px 4px;
+  }
+  .erasmus-text,
+  .heading-text {
+    font-size: 1rem;
+    letter-spacing: 1.2px;
+  }
+  .bottom-band {
+    font-size: 1rem;
+    padding: 12px 5%;
+  }
+}
+
+
+
+  </style>
+</head>
+<body>
+
+  <main class="container" role="main">
+
+    <header aria-label="Training header with ŻAK logo and title">
+      <div class="header-logos" role="img" aria-label="ŻAK organizational logo">
+        <a href="https://zakmalta.org" target="_blank" rel="noopener noreferrer" aria-label="ŻAK Malta website">
+          <img src="ZAKlog.png" alt="ŻAK Malta logo" />
+        </a>
+        <a href="https://youth.gov.mt" target="_blank" rel="noopener noreferrer" aria-label="Agenzija Żgħażagħ website">
+          <img src="Agenzija.png.webp" alt="Agenzija Żgħażagħ logo" />
+        </a>
+      </div>
+
+      <h1>ŻAK Malta Training 1 : Rooted</h1>
+      <p class="heading-text">24 - 26 ta' Settembru 2027
+      </p>
+      <p class="erasmus-text"> ŻAK House, Birkirkara Malta</p>
+    </header>
+
+    <div class="image-container" aria-label="Training photo">
+      <img src="RootedGroup.jpeg" alt="Community building and youth leadership training" />
+    </div>
+    <figure>
+      <figcaption>Ritratt mit-training tas-sena l-oħra fejn kellna parteċipanti min 5 ċentri differenti....</figcaption>
+    </figure>
+
+    <section class="bottom-band" aria-live="polite" style="font-style: normal;">
+      <p>L-ewwel Training Course taż-ŻAK għaż-żgħażagħ</p>
+      <p>Dan it-training ser jgħina niskopru aktar lilna nfusna bħala wlied maħbuba tal-Missier, u nifhmu li Hu tagħna l-qawwa li nħobbu.
+        Ser jgħina niskopru wkoll l--identità tagħna bħala membri tal-AK- l-
+essenza tal-preżenza tagħna f’din il-missjoni. </p>
+    </section>
+
+<section class="features" aria-label="Training learning objectives and experience" style="max-width: 1000px; margin: 0 auto;">
+  <article class="feature" tabindex="0" style="white-space: pre-line; font-size: clamp(1rem, 1.6vw, 1.15rem); max-width: 900px; margin: 0 auto;">
+    <h2 style="color: var(--color-mid); font-family: var(--font-serif); font-size: clamp(1.5rem, 2vw, 2rem); margin-bottom: 20px; text-align: center;">
+      Permezz ta dan it-training ser nifhmu aktar:
+    </h2>
+    1) xi tfisser li tkun ta’ servizz fl-AK.<br/>
+    2) il-proċess li nikbru fl-erba’ aspetti: l-interiorità, il-fraternità, l-ekkleżjalità u r-responsabbiltà.<br/>
+    3) il-prinċipji bażiċi tal-etika li jgħinuna nifhmu u nħarsu d-dinjità ta’ kull persuna.
+  </article>
+</section>
+
+  </main>
+
+  <section class="facilitator-section" aria-labelledby="testimonies-title">
+    <h2 id="testimonies-title" style="color: var(--color-mid); text-shadow: 1px 1px 3px rgba(211, 47, 47, 0.3); font-family: var(--font-serif); font-size: clamp(1.8rem, 3vw, 2.3rem); margin-top: 0; font-weight: 700; user-select: none; text-align: center; margin-bottom: 40px;">
+      Testimonji mill-Parteċipanti
+    </h2>
+
+    <div style="max-width: 900px; margin: 0 auto;">
+      <article style="display: flex; gap: 20px; margin-bottom: 32px; align-items: center; border-left: 4px solid var(--color-mid); padding-left: 16px;">
+        <img src="P1030300.JPG" alt="Maria" style="width: 120px; height: 120px; object-fit: cover; border-radius: 50%; box-shadow: 0 4px 15px rgba(0,0,0,0.1);" />
+        <blockquote style="font-style: italic; color: #a64444; font-size: clamp(1rem, 1.5vw, 1.15rem); line-height: 1.5; user-select: text; margin: 0;">
+          “We came to learn about Christian leadership, but discovered much of it through living, serving, reflecting, and sometimes failing together.
+
+The experience taught me that before attempting to lead others, we must first look into our own hearts. I found it fascinating how seemingly ordinary games and simple activities could reveal something of our strengths, weaknesses, hopes, and the things we hold dear in our hearts. ”
+
+          <footer style="margin-top: 8px; font-weight: 700; color: var(--color-highlight);">— Melchior, ŻAK Mosta participated in Training 1 Rooted 2026</footer>
+        </blockquote>
+      </article>
+
+      <article style="display: flex; gap: 20px; margin-bottom: 32px; align-items: center; border-left: 4px solid var(--color-mid); padding-left: 16px;">
+        <img src="JuliaV.JPG" alt="Jason" style="width: 120px; height: 120px; object-fit: cover; border-radius: 50%; box-shadow: 0 4px 15px rgba(0,0,0,0.1);" />
+        <blockquote style="font-style: italic; color: #a64444; font-size: clamp(1rem, 1.5vw, 1.15rem); line-height: 1.5; user-select: text; margin: 0;">
+          “This training helped me reflect and recognize how profound a relationship with God can be. I’ve realised that a short daily reflection time helps reduce stress and boost happiness. It also helped me open up and form deeper connections with friends. ”
+          <footer style="margin-top: 8px; font-weight: 700; color: var(--color-highlight);">— Julia Vella, ŻAK Imġarr, Training 1 Rooted 2026</footer>
+        </blockquote>
+      </article>
+
+      <article style="display: flex; gap: 20px; margin-bottom: 0; align-items: center; border-left: 4px solid var(--color-mid); padding-left: 16px;">
+        <img src="Faith2.jpg" alt="Sarah" style="width: 120px; height: 120px; object-fit: cover; border-radius: 50%; box-shadow: 0 4px 15px rgba(0,0,0,0.1);" />
+        <blockquote style="font-style: italic; color: #a64444; font-size: clamp(1rem, 1.5vw, 1.15rem); line-height: 1.5; user-select: text; margin: 0;">
+          “L-esperjenza tiegħi f'dan il-live in kienet waħda tassew pożittiva. Il-laqgħat li kellna matul dan il-weekend iktar milli jgħinuk tkun leader ta' grupp żgħażugħ, iktar għinuni nara kif ser inkun leader tajba b'mod spiritwali. Fis-sens li l-laqgħat għinuni nsib triqti lejn Alla u kif nista' nigwidha lil membri li ser ikolli iktar l'quddiem. F'dawn il-jiem kelli ċans sabiex nirrifletti fuq ir-relazzjoni bejni u bejn il-fidi reliġjuża tiegħi. Opportunita' tassew sabiħa u mhux li titlifha!
+”
+          <footer style="margin-top: 8px; font-weight: 700; color: var(--color-highlight);">— Faith, ŻAK Birżebbuġa, Training 1 Rooted 2026</footer>
+        </blockquote>
+      </article>
+    </div>
+  </section>
+
+  <section class="deadline-section" aria-labelledby="leader-prep-title" style="margin-top: 40px;">
+    <div class="deadline-info">
+      <span class="deadline-label">Leaders Application:</span>
+      <h2 id="leader-prep-title" class="deadline-date">Inħeġġiġkom tapplikaw sabiex tagħtu kontribut għal dan it-training</h2>
+      <a href="https://forms.gle/rjpX9UMTqPezD7Nu5" class="apply-button" role="button" aria-label="Leader Application Form" target="_blank" rel="noopener noreferrer">Leader Application</a>
+    </div>
+  </section>
+
+  <section class="deadline-section" aria-labelledby="deadline-title">
+    <div class="deadline-info">
+      <span class="deadline-label">Participant Application: </span>
+      <h2 id="deadline-title" class="deadline-date">Applika sal- <span class="highlight-date">15 ta' April, 2027</span></h2>
+      <p>Jekk jogħġobkom applikaw mil-iktar fis u rrispettaw id-deadline</p>
+      <p>💰 Prezz: €40 (kollox inkluż) 
+
+      Min għandu problema bil-flus inħeġġuħ ikellem lili/Presidenza</p>
+    </div>
+
+    <a href="https://forms.gle/Lm2gu6eQXJEkSu7P6" class="apply-button" role="button" aria-label="Apply to ŻAK Malta Youth Leadership Training" target="_blank" rel="noopener noreferrer">Participant Application</a>
+  </section>
+
+  <footer class="page-footer" role="contentinfo">
+    <div class="footer-left">
+      <img src="ZAKlog.png" alt="ŻAK logo" class="footer-logo" />
+      <div class="footer-text">
+        ŻAK<br/>
+        Żgħażagħ Azzjoni Kattolika
+      </div>
+    </div>
+
+    <div class="footer-right" aria-label="Contact information">
+      <h3>Contact</h3>
+      <p>Andreas Muscat</p>
+      <p><a href="mailto:formation.coord@zakmalta.org">formation.coord@zakmalta.org</a></p>
+      <p>+356 77719240</p>
+    </div>
+
+    <div class="footer-center">
+      <p>Din l-attività qed tiġi kkoordinata permezz tal-ħidma tal-Formation Coordinator u Administration Assistant fiż-ŻAK. Il-programm ta' ħidma taż-ŻAK huwa ssapportjat mill-Aġenzija Żgħażagħ permezz tal-fond operattiv INVEST 2026-2028. #Invest </p>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script>
+    const backToTopBtn = document.getElementById('back-to-top');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) backToTopBtn.style.display = 'block';
+      else backToTopBtn.style.display = 'none';
+    });
+    backToTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>
+
+</body>
+</html>
